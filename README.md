@@ -1,23 +1,9 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Rule World — Privacy Policy</title>
-<style>
-  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 760px;
-         margin: 40px auto; padding: 0 20px; color: #1a1d26; line-height: 1.6; }
-  h1 { font-size: 28px; } h2 { font-size: 20px; margin-top: 28px; }
-  code { background: #f0f1f5; padding: 1px 5px; border-radius: 4px; }
-  .muted { color: #5b6172; font-size: 14px; }
-</style>
-</head>
 <body>
   <h1>Privacy Policy — Rule World</h1>
-  <p class="muted">Last updated: <strong>[DATE]</strong></p>
+  <p class="muted">Last updated: <strong>19.08.2026</strong></p>
 
   <p>This Privacy Policy describes how <strong>Rule World</strong> (the "App"),
-  published by <strong>[YOUR NAME / COMPANY]</strong> ("we", "us"), handles
+  published by <strong>Oniva Software</strong> ("we", "us"), handles
   information when you use it. By using the App you agree to this policy.</p>
 
   <h2>Information we collect</h2>
@@ -63,6 +49,5 @@
   <p>We may update this policy; the "Last updated" date will change accordingly.</p>
 
   <h2>Contact</h2>
-  <p>Questions? Contact us at <strong>[YOUR CONTACT EMAIL]</strong>.</p>
+  <p>Questions? Contact us at <strong>onivasoftware@gmail.com</strong>.</p>
 </body>
-</html>
